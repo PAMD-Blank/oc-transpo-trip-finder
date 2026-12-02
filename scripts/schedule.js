@@ -71,7 +71,7 @@ function renderScheduleTable(data) {
 
         const tdStatus = document.createElement("td");
         tdStatus.className = "status-col";
-        tdStatus.textContent = statusText;
+        tdStatus.innerHTML = statusText ? `<span>${statusText}</span> <span class="nav-arrow">&gt;</span>` : `<span class="nav-arrow">&gt;</span>`;
 
         tr.appendChild(tdDepart);
         tr.appendChild(tdArrive);

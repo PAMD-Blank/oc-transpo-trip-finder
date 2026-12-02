@@ -57,7 +57,7 @@ function renderConfirmationCard(data, trip) {
 
     const depTime = document.createElement("p");
     depTime.className = "time-heading";
-    depTime.textContent = `Depart ${trip.depart}`;
+    depTime.textContent = `Departure Time: ${trip.depart}`;
 
     const depStation = document.createElement("p");
     depStation.className = "station-name";
@@ -69,7 +69,7 @@ function renderConfirmationCard(data, trip) {
 
     const arrTime = document.createElement("p");
     arrTime.className = "time-heading";
-    arrTime.textContent = `Arrive ${trip.arrive}`;
+    arrTime.textContent = `Arrival Time: ${trip.arrive}`;
 
     const arrStation = document.createElement("p");
     arrStation.className = "station-name";

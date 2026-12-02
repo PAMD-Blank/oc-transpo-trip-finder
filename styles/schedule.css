@@ -196,10 +196,12 @@
 
 .timetable tbody tr {
     cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .timetable tbody tr:hover {
-    background-color: #f9f9f9;
+    background-color: #f0f0f0;
+    box-shadow: inset 4px 0 0 #c8102e; 
 }
 
 .timetable tbody tr.nearest-row {
@@ -207,8 +209,14 @@
 }
 
 .timetable tbody tr.selected-row {
-    background-color: #f8c8c8;
+    background-color: #e6f0fa;
+    border-left: 4px solid #0b57d0;
     font-weight: bold;
+    color: #111;
+}
+
+.timetable tbody tr.selected-row .nav-arrow {
+    color: #0b57d0;
 }
 
 /* Confirmation Card */
@@ -239,4 +247,26 @@
 
 .station-address.last-address {
     margin-bottom: 0;
+}
+
+/* =========================================
+   UI Improvements (Based on Usability Test)
+   ========================================= */
+
+.instruction-text {
+    font-size: 15px;
+    font-weight: bold;
+    color: #111;
+    margin: 12px 0 14px 0;
+    padding-left: 6px;
+    border-left: 4px solid #c8102e;
+}
+
+.nav-arrow {
+    margin-left: 12px;
+    font-weight: bold;
+    color: #c8102e;
+    font-size: 16px;
+    display: inline-block;
+    vertical-align: middle;
 }
